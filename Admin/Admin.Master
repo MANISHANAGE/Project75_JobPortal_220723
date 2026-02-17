@@ -1,0 +1,81 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeBehind="Admin.master.cs" Inherits="Project75_JobPortal_220723.Admin.Admin" %>
+<%@ Register Src="~/Header.ascx" TagName="MyHeader" TagPrefix="aa" %>
+<%@ Register Src="~/Footer.ascx" TagName="MyFooter" TagPrefix="aa" %>
+
+<!DOCTYPE html>
+
+<html>
+<head runat="server">
+
+    <script src="../jquery.js"></script>
+    <link href="../menu.css" rel="stylesheet" />
+    <script src="../menu.js"></script>
+
+    <title></title>
+    <asp:ContentPlaceHolder ID="head" runat="server">
+    </asp:ContentPlaceHolder>
+</head>
+<body>
+    <form id="form1" runat="server">
+        <div>
+            <table>
+                <tr>
+                    <td>
+                        <aa:MyHeader id="h1" runat="server"></aa:MyHeader>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <div id="menu">
+		                    <ul class="menu">
+			             
+                                
+                            <li> <a href="HomeAdmin.aspx"> <span> Home </span> </a> </li>
+                            <li> <a href="#"> <span> Master Data </span> </a> 
+
+                                <ul>
+
+                                 <li> <a href="Manage_Country.aspx"> <span> Manage Country </span> </a> </li>
+                                 <li> <a href="Manage_State.aspx"> <span> Manage State </span> </a> </li>
+                                 <li> <a href="Manage_City.aspx"> <span> Manage City </span> </a> </li>
+                                 <li> <a href="Manage_Gender.aspx"> <span> Manage Gender </span> </a> </li>
+                                 <li> <a href="Manage_Qualification.aspx"> <span> Manage Qualification </span> </a> </li>
+                                 <li> <a href="Manage_JobProfile.aspx"> <span> Manage JobProfile </span> </a> </li>
+                                 <li> <a href="Manage_jobProfile_Skills.aspx"> <span> Manage JobProfile Skills </span> </a> </li>
+                                 <li> <a href="Manage_JobLocation.aspx"> <span> Manage JobLocation </span> </a> </li>
+
+                                </ul>
+
+                           </li>
+
+                             <li> <a href="ChangePassword_Admin.aspx"> <span> ChangePassword </span> </a> </li>
+                             <li> <a href="ManageJobPost.aspx"> <span> Manage JobPost </span> </a> </li>
+                             <li> <a href="Manage_JobSeeker.aspx"> <span> Manage JobSeeker </span> </a> </li>
+                             <li> <a href="Manage_JobRecruiter.aspx"> <span> Manage_JobRecruiter </span> </a> </li>
+                             <li> <a href="LogoutAdmin.aspx"> <span> Logout </span> </a> </li>
+                         
+                                        <%--<li><a href="#"><span>    Help    </span></a></li>
+			                            <li class="last"><a href="#"><span>    Contacts    </span></a></li>--%>
+		                    </ul>
+	                    </div>
+
+                    </td>
+                </tr>
+            
+                <tr>
+                    <td>
+                         <asp:ContentPlaceHolder ID="ContentPlaceHolder1" runat="server">
+                        </asp:ContentPlaceHolder>
+                    </td>
+                </tr>
+
+                <tr>
+                    <td>
+                        <aa:MyFooter id="f1" runat="server"></aa:MyFooter>
+                    </td>
+                </tr>
+            </table>
+        </div>
+    </form>
+</body>
+</html>

@@ -1,0 +1,68 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeBehind="Default.master.cs" Inherits="Project75_JobPortal_220723.Default" %>
+<%@ Register Src="~/Header.ascx" TagName="MyHeader" TagPrefix="aa" %>
+<%@ Register Src="~/Footer.ascx" TagName="MyFooter" TagPrefix="aa" %>
+
+<!DOCTYPE html>
+
+<html>
+<head runat="server">
+    
+    <script src="jquery.js"></script>
+    <link href="menu.css" rel="stylesheet" />
+    <script src="menu.js"></script>
+
+    <title></title>
+    <asp:ContentPlaceHolder ID="head" runat="server">
+    </asp:ContentPlaceHolder>
+</head>
+
+<body>
+    <form id="form1" runat="server">
+        <div>
+            <table>
+                <tr>
+                    <td>
+                        <aa:MyHeader id="h1" runat="server"></aa:MyHeader>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <div id="menu">
+		                    <ul class="menu">
+			                    
+                         <li> <a href="../JobSeeker/Registration_JobSeeker.aspx"> <span> Sign Up for JobSeeker </span> </a> </li>
+                         <li classs="last"> <a href="../JobRecruiter/Registeration_JobRecruiter.aspx"> <span> Sign Up for JobRecruiter </span> </a> </li>
+                         <li classs="last"> <a href="../Admin/Registration_Admin.aspx"> <span> Sign Up for Admin </span> </a> </li>
+                         <li> <a href="../Login.aspx"> <span> Sign In </span> </a> </li>
+                                
+                                <%--<li><a href="UserRegistration.aspx" style="font-size:large"><span>Add User</span></a></li>
+			                    <li><a href="ShowUser.aspx" style="font-size:large"><span>List of User's</span></a></li>
+                                <li><a href="Login.aspx" style="font-size:large"><span>Login</span></a></li>--%>
+			
+                                        <%--<li><a href="#"><span>Help</span></a></li>
+			                            <li class="last"><a href="#"><span>Contacts</span></a></li>--%>
+		                    </ul>
+	                    </div>
+
+                    </td>
+                </tr>
+
+            
+                <tr>
+                    <td>
+                         <asp:ContentPlaceHolder ID="ContentPlaceHolder1" runat="server">
+                        </asp:ContentPlaceHolder>
+                    </td>
+                </tr>
+
+                <tr>
+                    <td>
+                        <aa:MyFooter id="f1" runat="server"></aa:MyFooter>
+                    </td>
+                </tr>
+            </table>
+
+        </div>
+    </form>
+</body>
+</html>

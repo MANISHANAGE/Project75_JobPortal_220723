@@ -1,0 +1,63 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeBehind="JobRecruiter.master.cs" Inherits="Project75_JobPortal_220723.JobRecruiter.JobRecruiter" %>
+<%@ Register Src="~/Header.ascx" TagName="MyHeader" TagPrefix="aa" %>
+<%@ Register Src="~/Footer.ascx" TagName="MyFooter" TagPrefix="aa" %>
+
+<!DOCTYPE html>
+
+<html>
+<head runat="server">
+
+    <script src="../jquery.js"></script>
+    <link href="../menu.css" rel="stylesheet" />
+    <script src="../menu.js"></script>
+
+    <title></title>
+    <asp:ContentPlaceHolder ID="head" runat="server">
+    </asp:ContentPlaceHolder>
+</head>
+<body>
+    <form id="form1" runat="server">
+        <div>
+            <table>
+                <tr>
+                    <td>
+                        <aa:MyHeader id="h1" runat="server"></aa:MyHeader>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <div id="menu">
+		                    <ul class="menu">
+			                    
+                         <li> <a href="HomeJobRecruiter.aspx"> <span> Home </span> </a> </li>
+                        <li> <a href="JobPost_JobRecruiter.aspx"> <span> Job Post </span> </a> </li>
+                         <li> <a href="ChangePassword_JobRecruiter.aspx"> <span> ChangePassword </span> </a> </li>
+                         <li> <a href="LogoutJobRecruiter.aspx"> <span> Logout </span> </a> </li>
+                         
+                                        <%--<li><a href="#"><span>    Help    </span></a></li>
+			                            <li class="last"><a href="#"><span>    Contacts    </span></a></li>--%>
+		                    </ul>
+	                    </div>
+
+                    </td>
+                </tr>
+            
+                <tr>
+                    <td>
+                         <asp:ContentPlaceHolder ID="ContentPlaceHolder1" runat="server">
+                        </asp:ContentPlaceHolder>
+                    </td>
+                </tr>
+
+                <tr>
+                    <td>
+                        <aa:MyFooter id="f1" runat="server"></aa:MyFooter>
+                    </td>
+                </tr>
+            </table>
+
+        </div>
+        </div>
+    </form>
+</body>
+</html>
